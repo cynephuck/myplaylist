@@ -1,0 +1,249 @@
+#EXTM3U url-tvg="http://epg.one/epg.xml.gz,https://iptvx.one/epg/epg.xml.gz"
+
+
+#EXTINF:-1 group-title="Кино",Cinema
+http://127.0.0.1:6878/ace/getstream?infohash=4b9aab6ea7a9143085d887918f990d82189d700f
+#EXTINF:-1 group-title="Кино",CineMan
+http://127.0.0.1:6878/ace/getstream?infohash=71acc70a75cf545f379890d8e015ec47b92cc066
+
+#EXTINF:-1 group-title="Кино",Fox Life HD
+http://127.0.0.1:6878/ace/getstream?infohash=d8b7a3f67305d65d0c75602eb7ec8e7f1df6b8b7
+
+
+#EXTINF:-1 group-title="Кино",Retrovision Movies
+http://127.0.0.1:6878/ace/getstream?id=5d9c3be964c3ae5d9d719783c0fd43a279126a16
+#EXTINF:-1 group-title="Кино",Retrovision Movies
+http://127.0.0.1:6878/ace/getstream?infohash=cbf0747f05696abb517cf7ac3b16443945a315cd
+#EXTINF:-1 group-title="Кино",Retrovision Кинопанорама
+http://127.0.0.1:6878/ace/getstream?infohash=c8e3b1dd3e4f6ddbc926a9be6be0e3707610fa85
+
+
+#EXTINF:-1 group-title="Кино",Viju TV1000
+http://127.0.0.1:6878/ace/getstream?infohash=b2937e666b87952e13f299d9ee52bd77117f5ccb
+#EXTINF:-1 group-title="Кино",Viju TV1000 Action
+http://127.0.0.1:6878/ace/getstream?infohash=647c31eee02705588b3d84e6f4359d4c8123585b
+#EXTINF:-1 group-title="Кино",Viju+ Megahit
+http://127.0.0.1:6878/ace/getstream?infohash=2946debcde707ac6dff8c35f56a02ebefc5e094
+
+#EXTINF:-1 group-title="Кино",Детское кино International
+http://127.0.0.1:6878/ace/getstream?id=84793b73d68b5fc8aba1efb414a26219e8d9861a
+#EXTINF:-1 group-title="Кино",Детское кино International
+http://127.0.0.1:6878/ace/getstream?infohash=1caba4f91a3060510514c9ca2c64fa7c3c31c864
+#EXTINF:-1 group-title="Кино",Дом кино
+http://127.0.0.1:6878/ace/getstream?id=4403739564a9b19055786e9844ea48147b3f930b
+#EXTINF:-1 group-title="Кино",Дом кино Премиум
+http://127.0.0.1:6878/ace/getstream?infohash=1b86e011adec585107f75423b7c5827f2ce0e460
+
+#EXTINF:-1 group-title="Кино",Еврокино
+http://127.0.0.1:6878/ace/getstream?id=ff17d68f2dc92a24d5b88129e400b071a2ed4a70
+#EXTINF:-1 group-title="Кино",Ералаш
+http://127.0.0.1:6878/ace/getstream?infohash=8cec6ab291a7d545817d14e724d9c9bcba473f1e
+
+#EXTINF:-1 group-title="Кино",Кино ТВ
+http://127.0.0.1:6878/ace/getstream?infohash=4297ca60ff3262c95d183094b101c5d41440d4be
+#EXTINF:-1 group-title="Кино",Кино UHD
+http://127.0.0.1:6878/ace/getstream?id=038b448c810cad19a2a9e615d94696a23141e379
+#EXTINF:-1 group-title="Кино",Кино UHD
+http://127.0.0.1:6878/ace/getstream?infohash=d092686779efec6d9ccea4409d567b9dfbe29252
+#EXTINF:-1 group-title="Кино",Кино 1 International
+http://127.0.0.1:6878/ace/getstream?infohash=cc373ff0feac315bb9516b91108206a06ee0f260
+#EXTINF:-1 group-title="Кино",Кино 1 International
+http://127.0.0.1:6878/ace/getstream?infohash=bfdd00308ed1dec5d81a8f663293ef68120bdddd
+#EXTINF:-1 group-title="Кино",Кинокомедия
+http://127.0.0.1:6878/ace/getstream?id=dfb83e3ff3c570ba7346641c827d89bd472a18a2
+#EXTINF:-1 group-title="Кино",Киномикс
+http://127.0.0.1:6878/ace/getstream?id=3dba401ca5f2508ddfa955333e233d40d7f3572e
+#EXTINF:-1 group-title="Кино",Кинопоказ
+http://127.0.0.1:6878/ace/getstream?infohash=403a3d7707586a2639237ea4d441cc029459524c
+
+#EXTINF:-1 group-title="Кино",Мистер Бин
+http://127.0.0.1:6878/ace/getstream?infohash=9397eccff2cb0b7db3b66ef3869f61be5b350bf4
+#EXTINF:-1 group-title="Кино",Мосфильм. Золотая коллекция
+http://127.0.0.1:6878/ace/getstream?id=50c13be1307994322057222dbbeefd22622e333d
+
+#EXTINF:-1 group-title="Кино",Русский детектив
+http://127.0.0.1:6878/ace/getstream?id=0028b93215ac25fb20fac7938a5697cf835a4a36
+#EXTINF:-1 group-title="Кино",Русский иллюзион
+
+
+#EXTINF:-1 group-title="Кино",Страшное HD
+http://127.0.0.1:6878/ace/getstream?id=d47c7365f67b9b8169404e1c4d86fd698307fa15
+
+
+#EXTINF:-1 group-title="Кино",Шокирующее HD
+http://127.0.0.1:6878/ace/getstream?infohash=90f87b7e2044d25ce1e483774bded9ccf961e697
+
+#EXTINF:-1 group-title="Сити Эдем",КиноДетектив
+http://127.0.0.1:6878/ace/getstream?infohash=f929cfbd49878d567aa199b0e5fb16f5451c29a7
+#EXTINF:-1 group-title="Сити Эдем",КиноДрама
+http://127.0.0.1:6878/ace/getstream?infohash=924d5df612a02e157a1165b62c8dc41516337ad0
+#EXTINF:-1 group-title="Сити Эдем",Киноклассика
+http://127.0.0.1:6878/ace/getstream?infohash=9066119e386a2ae5ed616bfc61a93e0dd011b3d1
+#EXTINF:-1 group-title="Сити Эдем",КиноКомедия
+http://127.0.0.1:6878/ace/getstream?infohash=d2d0908582d4a49626db8b2833565c2e6d177f4f
+#EXTINF:-1 group-title="Сити Эдем",КиноМистика
+http://127.0.0.1:6878/ace/getstream?infohash=9ec90c31d2a3102dd744722b4a4d47ece76d4994
+#EXTINF:-1 group-title="Сити Эдем",КиноНовелла
+http://127.0.0.1:6878/ace/getstream?infohash=009c25ea51d081cfa6695c1e47b570fb4549380c
+#EXTINF:-1 group-title="Сити Эдем",КиноЭкшен
+http://127.0.0.1:6878/ace/getstream?infohash=e37df91880ae6c5bda20ab784c80c5d711d498de
+
+#EXTINF:-1 group-title="BCU",BCU Action HD
+http://127.0.0.1:6878/ace/getstream?id=ac82e6570ec2137e9e56dcefa5bdc54ff790bc54
+#EXTINF:-1 group-title="BCU",BCU Catastrophe HD
+http://127.0.0.1:6878/ace/getstream?id=aeaeae9ce8696813734ee21c0713929f461cf371
+#EXTINF:-1 group-title="BCU",BCU Cinema
+http://127.0.0.1:6878/ace/getstream?id=66915c66a5a5f3f89ea41700d3c32bb3a6062ba4
+#EXTINF:-1 group-title="BCU",BCU Cinema+ HD
+http://127.0.0.1:6878/ace/getstream?id=bd0150e4082d4a3c6d0cfd5f8ee21ae33092866d
+#EXTINF:-1 group-title="BCU",BCU Comedy HD
+http://127.0.0.1:6878/ace/getstream?id=8f7c250bba5197733583fdd64d240f32ff9958aa
+#EXTINF:-1 group-title="BCU",BCU Cosmo HD
+http://127.0.0.1:6878/ace/getstream?id=a842fe2a71043c3e15e4ea6851af34aabf00dff1
+#EXTINF:-1 group-title="BCU",BCU Criminal HD
+http://127.0.0.1:6878/ace/getstream?id=b987e76986be71e070b7a3c8516a3beef348b9c7
+#EXTINF:-1 group-title="BCU",BCU Fantastic HD
+http://127.0.0.1:6878/ace/getstream?id=9aece1167d82d7f3fdc36493a11de28b45ed75bb
+#EXTINF:-1 group-title="BCU",BCU Filmystic HD
+http://127.0.0.1:6878/ace/getstream?id=ead5111aea99166535f7d32fc6976c7c4a4c38d6
+#EXTINF:-1 group-title="BCU",BCU History HD
+http://127.0.0.1:6878/ace/getstream?id=3a43c9534e29fe4bced0b6b52d84208e8731a1c6
+#EXTINF:-1 group-title="BCU",BCU Kids HD
+http://127.0.0.1:6878/ace/getstream?id=8cee61d7252426713403bf5d12acbf5a742b30ba
+#EXTINF:-1 group-title="BCU",BCU Kids+ HD
+http://127.0.0.1:6878/ace/getstream?id=c37f4c259b1a38e5cef0db764a0531dd2c706e60
+#EXTINF:-1 group-title="BCU",BCU Kinorating HD
+http://127.0.0.1:6878/ace/getstream?id=28c8f0bb16a323db3a4b6189cd3fb35d1f57a736
+#EXTINF:-1 group-title="BCU",BCU Kinozakaz HD
+http://127.0.0.1:6878/ace/getstream?id=e51c5d8b3f61796fbe0fca332c5bf13cf0f9ef84
+#EXTINF:-1 group-title="BCU",BCU Marvel HD
+http://127.0.0.1:6878/ace/getstream?id=b437118a4f66ac71cd9b16e2d30b0aff7baf7541
+#EXTINF:-1 group-title="BCU",BCU Premiere HD
+http://127.0.0.1:6878/ace/getstream?id=c248c963c8de10771ace5f3d370566c1b4a6e4ad
+#EXTINF:-1 group-title="BCU",BCU Premiere UHD
+http://127.0.0.1:6878/ace/getstream?id=4b598726baad9f7a96f8fed7f4415f8379d6d5f9
+#EXTINF:-1 group-title="BCU",BCU Reality HD
+http://127.0.0.1:6878/ace/getstream?id=d2d86cf5b97ec439b604627b0fb5b18882ea34a4
+#EXTINF:-1 group-title="BCU",BCU Stars HD
+http://127.0.0.1:6878/ace/getstream?id=b51a7479bd0ba533ac322799f89a26dfb22dedb2
+#EXTINF:-1 group-title="BCU",BCU Survival HD
+http://127.0.0.1:6878/ace/getstream?id=ac539b6110a210c6e6fcef26a61170b05f01888e
+#EXTINF:-1 group-title="BCU",BCU TruMotion
+http://127.0.0.1:6878/ace/getstream?id=bd9eab96495d0bc1b940afd7161455c2e69b9a24
+#EXTINF:-1 group-title="BCU",BCU VHS HD
+http://127.0.0.1:6878/ace/getstream?id=26168a25a71df0ba02344ee1b6be4d281a42ed39
+#EXTINF:-1 group-title="BCU",BCU Кинозал Premiere 1 HD
+http://127.0.0.1:6878/ace/getstream?id=aeb2a969592f32d318e362601e3dfa9b51672039
+#EXTINF:-1 group-title="BCU",BCU Кинозал Premiere 2 HD
+http://127.0.0.1:6878/ace/getstream?id=0e1f8b3f3bcc338c333fc131b0817fdfc4ebf13b
+#EXTINF:-1 group-title="BCU",BCU Кинозал Premiere 3 HD
+http://127.0.0.1:6878/ace/getstream?id=395e35eb507c28e97c313cf72d7817784fc214d5
+#EXTINF:-1 group-title="BCU",BCU Кинозал СССР HD
+http://127.0.0.1:6878/ace/getstream?id=9fcf8f56aeb2e49fe2eff5d7c445d1058a03ce4c
+#EXTINF:-1 group-title="BCU",BCU Мультсериал
+http://127.0.0.1:6878/ace/getstream?id=821cfc152e1130591fe8255c5d3535b6aa89cd53
+#EXTINF:-1 group-title="BCU",BCU Романтика HD
+http://127.0.0.1:6878/ace/getstream?id=f45a2775a15f7f719e1f0e8e13468bbfa7f54017
+
+#EXTINF:-1 group-title="Usba",Usba Кинозал 1
+http://127.0.0.1:6878/ace/getstream?id=86ebd2825e6317a6ff94ec2e0768e79d97ef8330
+#EXTINF:-1 group-title="Usba",Usba Кинозал 2
+http://127.0.0.1:6878/ace/getstream?id=1400de52d88a0be5e5fe4c505dbe3c800cf916e4
+#EXTINF:-1 group-title="Usba",Usba Кинозал 3
+http://127.0.0.1:6878/ace/getstream?id=27b6152591d86f184608434d711567c40c100114
+#EXTINF:-1 group-title="Usba",Usba Кинозал 4
+http://127.0.0.1:6878/ace/getstream?id=f1d5bf98a4558aee39f126da8d5e264b744dd649
+#EXTINF:-1 group-title="Usba",Usba Кинозал 5
+http://127.0.0.1:6878/ace/getstream?id=9fd49f29afe0bfa1aef56551590a07875fd0a352
+#EXTINF:-1 group-title="Usba",Usba Кинозал 6
+http://127.0.0.1:6878/ace/getstream?id=393cbb001f222a3540033999d60ddb7983ffeead
+#EXTINF:-1 group-title="Usba",Usba Кинозал 7
+http://127.0.0.1:6878/ace/getstream?id=0f372bc4499588af4f66e40df1bb19b014917347
+#EXTINF:-1 group-title="Usba",Usba Кинозал 8
+http://127.0.0.1:6878/ace/getstream?id=1d09c399ed709a4391a19dd00988840e157da993
+#EXTINF:-1 group-title="Usba",Usba Кинозал 9
+http://127.0.0.1:6878/ace/getstream?id=ca9f76401cfa780c82f0cb120f80ab589310d454
+#EXTINF:-1 group-title="Usba",Usba Кинозал 10
+http://127.0.0.1:6878/ace/getstream?id=aa1ea810e4435afee9a8be1b9b6197b37690689f
+#EXTINF:-1 group-title="Usba",Usba Кинозал 11
+http://127.0.0.1:6878/ace/getstream?id=dd845623e1f465d636ed7efbd734fa30753d21ec
+#EXTINF:-1 group-title="Usba",Usba Кинозал 12
+http://127.0.0.1:6878/ace/getstream?id=fbbf79a937ce0684d4add72a264601275fc8cbf7
+#EXTINF:-1 group-title="Usba",Usba Кинозал 13
+http://127.0.0.1:6878/ace/getstream?id=1608df760b878faf4a9ffc64b0e5678bc707cc74
+#EXTINF:-1 group-title="Usba",Usba Кинозал 14
+http://127.0.0.1:6878/ace/getstream?id=f9f2e9de9464fc4a182121e6d249b217df40ac51
+#EXTINF:-1 group-title="Usba",Usba Кинозал 15
+http://127.0.0.1:6878/ace/getstream?id=027ab9c84885f81b866f07af75f05dd29bb203e7
+#EXTINF:-1 group-title="Usba",Usba Кинозал 16
+http://127.0.0.1:6878/ace/getstream?id=6b63d518cd0eed3dbdc16ffbbc6625aadd2d6543
+#EXTINF:-1 group-title="Usba",Usba Кинозал 17
+http://127.0.0.1:6878/ace/getstream?id=413c99d28d1182f730ac61d7f4bed8d75be383f4
+#EXTINF:-1 group-title="Usba",Usba Кинозал 18
+http://127.0.0.1:6878/ace/getstream?id=d69457c90de705cb294f6d813f2903f9242a9f11
+#EXTINF:-1 group-title="Usba",Usba Кинозал 19
+http://127.0.0.1:6878/ace/getstream?id=a66547c3b58ce02241872de69b62302832846216
+#EXTINF:-1 group-title="Usba",Usba Кинозал 20
+http://127.0.0.1:6878/ace/getstream?id=8a3b5e6bbb9d16df6f725a99c5fc29960f26d0b5
+#EXTINF:-1 group-title="Usba",Usba Кинозал 21
+http://127.0.0.1:6878/ace/getstream?id=28acd6d11f4d94d33d2859ed859c2e6b5632177c
+#EXTINF:-1 group-title="Usba",Usba Кинозал 22
+http://127.0.0.1:6878/ace/getstream?id=980a46ea7e6271d8234a023234c6dc83664da38c
+#EXTINF:-1 group-title="Usba",Usba Кинозал 23
+http://127.0.0.1:6878/ace/getstream?id=a7986fa90fa3f45b70ca403deed06ff7a37111a9
+#EXTINF:-1 group-title="Usba",Usba Кинозал 24
+http://127.0.0.1:6878/ace/getstream?id=b8de95460d5472eac9b88d35515c9435e6dd70e1
+#EXTINF:-1 group-title="Usba",Usba Кинозал 25
+http://127.0.0.1:6878/ace/getstream?id=b9da4372e77f9c0a92bd8e5fca6b53b5986bd3bb
+
+#EXTINF:-1 group-title="Usba",Usba Кинозал 27
+http://127.0.0.1:6878/ace/getstream?id=90abf82574f001d01df890dec96dae40e5bf7a26
+#EXTINF:-1 group-title="Usba",Usba Кинозал 28
+http://127.0.0.1:6878/ace/getstream?id=2478f72db1252e85784234b0ae317e2310190691
+#EXTINF:-1 group-title="Usba",Usba Кинозал 29
+http://127.0.0.1:6878/ace/getstream?id=1af374930b9630a311733ac19667badd54a66bbc
+#EXTINF:-1 group-title="Usba",Usba Кинозал 30
+http://127.0.0.1:6878/ace/getstream?id=24073d59ff6eeb0a0c76b58ec42ed8e4e63dc539
+#EXTINF:-1 group-title="Usba",Usba Кинозал 31
+http://127.0.0.1:6878/ace/getstream?id=df7a9d7e737f7aeb6353b41cfc595647bda8e389
+
+#EXTINF:-1 group-title="Usba",Usba Кинозал 33
+http://127.0.0.1:6878/ace/getstream?id=662f445ccd91296de59042c688e973796812b43d
+#EXTINF:-1 group-title="Usba",Usba Кинозал 34
+http://127.0.0.1:6878/ace/getstream?id=753a04062f92501b52b16813ee7eaec70f58c7d7
+#EXTINF:-1 group-title="Usba",Usba Кинозал 35
+http://127.0.0.1:6878/ace/getstream?id=c7adacaa945d7aedb0681c34b7dbfdcb4acf42ee
+#EXTINF:-1 group-title="Usba",Usba Кинозал 36
+http://127.0.0.1:6878/ace/getstream?id=f7a866d8cf14431af3830bd52c23bbd9ee10ab05
+#EXTINF:-1 group-title="Usba",Usba Кинозал 37
+http://127.0.0.1:6878/ace/getstream?id=5d8a025b0a8665c4b23cd9d997a94adff733bd17
+
+
+
+
+#EXTINF:-1 group-title="Познавательные",Animal Planet
+http://127.0.0.1:6878/ace/getstream?infohash=568159b1059c7bbe3eaf40f123541fef86ef83cb
+#EXTINF:-1 group-title="Познавательные",Discovery HD
+http://127.0.0.1:6878/ace/getstream?infohash=6477d56108d979adf1a069b26c820e749b94b9da
+#EXTINF:-1 group-title="Познавательные",History HD
+http://127.0.0.1:6878/ace/getstream?id=b5e4d600404702a7d50e01e64f82ea1d26b68f63
+#EXTINF:-1 group-title="Познавательные",History HD
+http://127.0.0.1:6878/ace/getstream?infohash=4f7be698925e8df0bc338170a81c390d3cb391
+
+#EXTINF:-1 group-title="Познавательные",Love Nature 4K
+http://127.0.0.1:6878/ace/getstream?infohash=cd8c7fcc7fb8c597d64b41429e0596887e097e54
+#EXTINF:-1 group-title="Познавательные",Nat Geo Wild (нет звука)
+http://127.0.0.1:6878/ace/getstream?infohash=c0280edf1a8bab3e8ea8fd33e12d1009c9f09e11
+
+#EXTINF:-1 group-title="Познавательные",Viju+ Planet 
+http://127.0.0.1:6878/ace/getstream?infohash=14c74e9552c440606b9f628cc4f50dc14e2dfc2b
+#EXTINF:-1 group-title="Познавательные",Живая планета
+http://127.0.0.1:6878/ace/getstream?id=f0c3168c975df3630ce2fd15009bf551dda05118
+
+
+
+
+#EXTINF:-1 group-title="Музыка",Bridge Deluxe
+http://127.0.0.1:6878/ace/getstream?id=
+#EXTINF:-1 group-title="Музыка",CHD TV RU ROCK
+http://127.0.0.1:6878/ace/getstream?id=509912827c3497ad2435f9e951a67b11ab514eb4
